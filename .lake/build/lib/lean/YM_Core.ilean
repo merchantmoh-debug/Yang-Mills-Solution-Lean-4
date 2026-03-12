@@ -1,0 +1,1 @@
+{"decls":{},"directImports":[["YM_Core.YangMills",false,false,false],["YM_Core.GaugeOrbitSpace",false,false,false],["YM_Core.SpectralGap",false,false,false],["YM_Core.WittenOperator",false,false,false],["YM_Core.Confinement",false,false,false],["YM_Core.MassGap",false,false,false]],"module":"YM_Core","references":{},"version":5}
